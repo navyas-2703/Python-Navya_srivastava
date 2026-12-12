@@ -15,19 +15,22 @@ A structured collection of Python programs and solutions.
 |-------|--------|
 | Arrays | ✅ Done |
 | Strings | ✅ Done |
-| Sorting | 🔄 In Progress |
-| Linked Lists | ⏳ Upcoming |
-| Trees | ⏳ Upcoming |
-| Dynamic Programming | ⏳ Upcoming |
+| Sorting | ✅ Done |
+| Linked Lists | ✅ Done |
+| Trees | ✅ Done |
+| Dynamic Programming | ✅ Done |
+| Graphs | 🔄 In Progress |
 
 ---
 
 ## 🚀 How to Run
 
-```bash
 python dsa/arrays/arrays_basics.py
 python dsa/strings/strings_basics.py
-```
+python dsa/sorting/sorting_basics.py
+python dsa/linked_lists/linked_list_basics.py
+python dsa/trees/trees_basics.py
+python dsa/dynamic_programming/dp_basics.py
 
 ---
 
